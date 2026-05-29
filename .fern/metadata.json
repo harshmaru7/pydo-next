@@ -1,0 +1,16 @@
+{
+  "cliVersion": "5.38.1",
+  "generatorName": "fernapi/fern-python-sdk",
+  "generatorVersion": "5.14.3",
+  "generatorConfig": {
+    "client": {
+      "class_name": "DigitalOcean",
+      "filename": "client.py"
+    },
+    "package_name": "pydo"
+  },
+  "originGitCommit": "bf6beaa9b86131c6ef3fb2e3261ad630ab6ffb5f",
+  "originGitCommitIsDirty": true,
+  "invokedBy": "ci",
+  "ciProvider": "github"
+}
